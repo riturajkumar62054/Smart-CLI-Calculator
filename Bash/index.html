@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Smart CLI Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Smart CLI Calculator</h1>
+    <p class="subtitle">
+        A smart calculator with arithmetic operations, scientific functions,
+        and unit conversions.
+    </p>
+
+    <!-- Calculator -->
+    <div class="calculator">
+
+        <input type="text" id="display" readonly>
+
+        <div class="buttons">
+            <button onclick="appendValue('7')">7</button>
+            <button onclick="appendValue('8')">8</button>
+            <button onclick="appendValue('9')">9</button>
+            <button onclick="appendValue('/')">÷</button>
+
+            <button onclick="appendValue('4')">4</button>
+            <button onclick="appendValue('5')">5</button>
+            <button onclick="appendValue('6')">6</button>
+            <button onclick="appendValue('*')">×</button>
+
+            <button onclick="appendValue('1')">1</button>
+            <button onclick="appendValue('2')">2</button>
+            <button onclick="appendValue('3')">3</button>
+            <button onclick="appendValue('-')">−</button>
+
+            <button onclick="appendValue('0')">0</button>
+            <button onclick="appendValue('.')">.</button>
+            <button onclick="calculate()">=</button>
+            <button onclick="appendValue('+')">+</button>
+
+            <button class="clear" onclick="clearDisplay()">C</button>
+        </div>
+    </div>
+
+    <!-- Scientific Calculator -->
+    <div class="scientific">
+
+        <h2>Scientific Functions</h2>
+
+        <input type="number" id="sciInput" placeholder="Enter value">
+
+        <div class="sci-buttons">
+            <button onclick="scientific('sin')">sin</button>
+            <button onclick="scientific('cos')">cos</button>
+            <button onclick="scientific('tan')">tan</button>
+            <button onclick="scientific('log')">log</button>
+            <button onclick="scientific('sqrt')">sqrt</button>
+            <button onclick="scientific('square')">x²</button>
+        </div>
+
+        <h3 id="sciResult"></h3>
+
+    </div>
+
+    <!-- Unit Converter -->
+    <div class="converter">
+
+        <h2>Unit Converter</h2>
+
+        <input type="number" id="convertInput" placeholder="Enter value">
+
+        <select id="conversionType">
+            <option value="cm-inch">Centimeter → Inch</option>
+            <option value="inch-cm">Inch → Centimeter</option>
+            <option value="kg-pound">Kilogram → Pound</option>
+            <option value="pound-kg">Pound → Kilogram</option>
+            <option value="c-f">Celsius → Fahrenheit</option>
+            <option value="f-c">Fahrenheit → Celsius</option>
+        </select>
+
+        <button onclick="convert()">Convert</button>
+
+        <h3 id="convertResult"></h3>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
